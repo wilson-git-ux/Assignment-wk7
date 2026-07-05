@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Event Propagation</title>
+
+<style>
+
+body{
+    font-family:Arial;
+    margin:40px;
+}
+
+.outer{
+    background:#90caf9;
+    padding:40px;
+}
+
+.middle{
+    background:#81c784;
+    padding:30px;
+}
+
+.inner{
+    background:#ffcc80;
+    padding:20px;
+}
+
+button{
+    margin-top:20px;
+    padding:10px 20px;
+}
+
+</style>
+
+</head>
+<body>
+
+<h2>Event Bubbling Demo</h2>
+
+<div class="outer">
+
+    Outer Div
+
+    <div class="middle">
+
+        Middle Div
+
+        <div class="inner">
+
+            Inner Div
+
+            <br><br>
+
+            <button id="stopBtn">Stop Propagation</button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="demo.js"></script>
+
+</body>
+</html>
